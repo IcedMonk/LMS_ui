@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { Clock, Users, Star, Play } from 'lucide-react';
 import { Course } from '../types/index';
 import { ImageWithFallback } from './figma/ImageWithFallback';

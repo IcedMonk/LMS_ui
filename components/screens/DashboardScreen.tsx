@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { BookOpen, Clock, Trophy, Target } from 'lucide-react';
 import { DashboardHeader } from '../DashboardHeader';
 import { StatsCard } from '../StatsCard';

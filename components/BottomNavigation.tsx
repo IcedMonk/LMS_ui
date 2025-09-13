@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { Home, BookOpen, Trophy, User } from 'lucide-react';
 
 interface BottomNavigationProps {

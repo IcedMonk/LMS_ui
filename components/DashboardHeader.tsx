@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { Bell, Search } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import { User } from '../types/index';

@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { Settings, Edit3, Bell, Shield, HelpCircle, LogOut, ChevronRight } from 'lucide-react';
 import { mockUser } from '../../data/mockData';
 import { ImageWithFallback } from '../figma/ImageWithFallback';

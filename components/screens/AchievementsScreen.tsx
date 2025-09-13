@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { Trophy, Calendar, Target, Clock } from 'lucide-react';
 import { mockUser, mockAchievements } from '../../data/mockData';
 import { StatsCard } from '../StatsCard';
