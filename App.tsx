@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { BottomNavigation } from './components/BottomNavigation';
 import { DashboardScreen } from './components/screens/DashboardScreen';
 import { CourseDetailScreen } from './components/screens/CourseDetailScreen';

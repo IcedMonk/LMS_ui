@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { ArrowLeft, Play, Pause, SkipForward, CheckCircle, Clock } from 'lucide-react';
 import { useState } from 'react';
 import { Lesson } from '../../types/index';

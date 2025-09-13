@@ -1,5 +1,5 @@
-import { motion } from 'motion/react';
-import { ArrowLeft, Play, Clock, Users, Star, BookOpen, Award } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { ArrowLeft, Play, Clock, Users, Star, BookOpen } from 'lucide-react';
 import { Course, Lesson } from '../../types/index';
 import { mockLessons } from '../../data/mockData';
 import { ImageWithFallback } from '../figma/ImageWithFallback';
